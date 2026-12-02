@@ -14,7 +14,7 @@ The brief says what the business needs. Keep every line of it free of how the th
 
 # {feature: name}
 
-This brief holds the requirements for one {Feature}: what must be true, for whom, and how you will know it is. They are one input to your detailed specification. The architecture and the test plan are the others, and those are yours. A business decision this brief does not settle is not yours to decide: ask. Both lists are near the end.
+This brief holds the requirements for one {Feature}: what must be true, for whom, and how you will know it is. They are one input to your detailed specification. The architecture and the test plan are the others, and those are yours. A business decision this brief does not settle, or lists under "Open {Questions}", is not yours to decide: ask the business analyst on the tracker item this brief came with, giving the options you can see and the one you would take.
 
 ## Where this comes from
 {job: version}
@@ -42,17 +42,6 @@ As the business recorded it:
 The business's own words, with what each means here. Use them as written.
 
 {block: glossary}
-
-## Who is involved
-{job: actors}
-
-> {slot: up to 80 words, from the Stakeholders of each step, the requirements and the examples}
-> Replace these quoted lines with one sentence for each person or group that a requirement, an example or a step names, saying what that person or group does or receives here, in the business's words.
-> Done when every person or group named in a step, a requirement or an example has one sentence, and every name in the passage is one of those.
-
-Who takes part in which step:
-
-{block: actors}
 
 ## {Requirements}
 {job: rules}
@@ -115,7 +104,7 @@ These {Requirements} bear on every {Feature} of this work. They are named here, 
 ## Seen in the present system
 {job: open}
 
-None of this is a requirement. Each line is something the present system or a document was seen to do, with what the business has said of it. Build to the requirements above; where it says "{unconfirmed}", ask before you rely on it or remove it.
+None of this is a requirement. Each line is something the present system or a document was seen to do, with what the business has said of it. Build to the requirements above; where it says "{unconfirmed}", ask before you rely on it or remove it. Copy nothing from the present system: where you would have to rely on something it does that these requirements do not cover, ask the analyst first.
 
 {block: observed}
 
@@ -129,13 +118,6 @@ If working that out shows this {Feature} is too large to specify as one piece, s
 Points that came up with the business and were left to you:
 
 {block: left to engineering}
-
-## Not yours to decide
-{job: ask}
-
-Every open question above, anything this brief names for the whole work, and any business decision this brief does not cover: what the rule is, who may do something, what a person is told, an amount, a date or a limit. When you meet one, ask the business analyst, on the tracker item this brief came with, giving the question in one sentence, the options you can see and the one you would take if forced. If you have to build before the answer comes, say what you built on. If the present system does something these requirements do not mention, tell the analyst what happens, in business words, and where you saw it; copy nothing from it.
-
-{block: people}
 
 ## Trace
 {job: trace}

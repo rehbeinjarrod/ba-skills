@@ -22,47 +22,34 @@ Say what you want in your own words; the assistant picks the skill. There is a p
 
 There is no setup step. The first thing you capture starts your records, in a file called `work.md` in the folder you are working in.
 
-## Install in Claude Code
+## Start here
 
-In a Claude Code session, type these two lines, one at a time:
+[Install it, and do a first small job](docs/skills/getting-started.md) is one page to follow from top to bottom: installing in Cursor or Claude Code, with what you should see at each step; how to update and tell which release you have; what leaves your machine and what stays; and a first job from notes to a brief, with made-up material.
 
-```
-/plugin marketplace add rehbeinjarrod/ba-skills
-/plugin install jarrodrehbein@ba-skills
-```
+Three things from it, in short:
 
-Install the whole plugin: a skill is not installable alone, because every skill uses the one helper and the one set of shared rules and method cards. To limit it, remove the folders of the skills you do not want from the plugin's `skills/` folder. Then start a new session. To check it worked, type `/plugin` and look for `jarrodrehbein` under the installed plugins, or ask "which BA skills do you have?": the answer should name the nine above.
+- Install the whole plugin and leave it whole. A skill is not installable alone, and a skill folder you remove comes back at an update, or gets in its way.
+- Choose the model yourself. A tool that picks the model for you, to save cost, can hand a job to a small one, and some jobs are known to go wrong there.
+- The plugin sends nothing by itself. What you type goes to the model your assistant uses, and a brief goes to Confluence or Jira only when you ask.
 
-To get a later release:
+## What is coming, and known problems
 
-```
-/plugin marketplace update ba-skills
-/plugin update jarrodrehbein@ba-skills
-```
+[CHANGELOG.md](CHANGELOG.md) says what changed in each release. Its top entry also lists the changes made that no release holds yet, each as you will see it, the problems known, with which jobs can go wrong on a small model and what to do, and what was decided against.
 
-## Install in Cursor
-
-Cursor installs a plugin from a repository through a team's marketplace. In the Cursor dashboard, open Plugins, choose to import from a repository, and give `rehbeinjarrod/ba-skills`. Then turn the `jarrodrehbein` plugin on. Install the whole plugin; to limit it, remove the skill folders you do not want. To check it worked, ask "which BA skills do you have?" in a new chat.
-
-One thing to know in Cursor: for a skill that takes several turns (a draft, then your reply, then a confirmation), use a custom mode (Alt+Enter), so the same skill carries on from turn to turn.
-
-## What you need
-
-- Claude Code or Cursor.
-- Python 3, which the skills use for counting, checking and assembling. Web sessions have it. On a desktop, install it if the assistant says it cannot run its helper.
-- To send briefs to a wiki or a tracker, a connection to them in your session. Without one, briefs are left in your folder for you to place by hand.
+The list is as old as the copy you are reading. To see which release that is, run `python3 helper/ba.py --version` from the plugin's folder; [the page to start from](docs/skills/getting-started.md) says where that folder is. Do not ask the assistant: it can give a number that is not yours.
 
 ## What is in this repository
 
 - `skills/`: the nine skills.
 - `helper/`: the one helper the skills run, with the default house (words and templates) beside it.
 - `shared/`: the rules, the Confluence note and the method cards every skill reads.
-- `docs/skills/`: the pages for people.
+- `docs/skills/`: the pages for people: the one to start from, one for each skill, one for the helper, and one for each of the six methods of questioning the assistant names as it uses them.
 - `.claude-plugin/` and `.cursor-plugin/`: what lets each tool install the plugin.
-- `CHANGELOG.md`: what changed in each release.
+- `FEEDBACK.md`: what a useful report of a problem says, and what must never be in one.
+- `CHANGELOG.md`: what changed in each release, and at its top what is coming and the problems known.
 - `MANIFEST.sha256`: a list of every file in the release with its checksum.
 
-Every file here is built from a private workshop and replaced whole at each release, so changes are not made here. To report a problem or ask for a change, open an issue.
+Every file here is built from a private workshop and replaced whole at each release, so changes are not made here. Before you report a problem, read [what a useful report says](FEEDBACK.md), and what must never be in one.
 
 ## Licence
 

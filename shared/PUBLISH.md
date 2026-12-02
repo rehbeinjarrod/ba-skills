@@ -10,7 +10,7 @@ Done when: it prints a note. A printout that begins "Fetch" asks for a house pag
 
 ## 2. Read the note
 
-Done when: you can name each page to find or create and each `Create`, `Update`, `Attach` and `Link` line it holds, or that it holds none.
+Done when: you can name each page to find or create and each `Create`, `Before creating`, `Update`, `Get the page`, `Attach`, `Comments`, `Link` and `Check` line it holds, or that it holds none.
 
 ## 3. Hand over, when there is nothing to send to
 
@@ -20,9 +20,14 @@ Done when: the reply names both files and that place.
 
 ## 4. Send
 
-Do each line in the note's order, with the IDs, project, type, title and parent as written. Where a line names a file as the body, read the file and send its whole text, character for character. An `Attach` line names a file to attach to an item as it is; the line under it says what to do when your tools cannot.
+Do each line in the note's order, with the IDs, project, type, title and parent as written:
 
-Done when: each call has succeeded and you hold each reply's ID or key, version and link. A failed call is told to the person, and nothing is recorded.
+- Make no call that no line names.
+- A line that names a file as the body: send the file's whole text, character for character, in the format the line names.
+- An `Attach` line: attach the file as it is. A reply that hands back a command to run has not attached the file: run the command, as the line after it says.
+- A line that says to save what you read to a file: write the body the reply holds to that file exactly as it came. Correct nothing, even if it looks wrong: a difference is what the check is for.
+
+Done when: each call has succeeded and you hold each reply's ID or key, version and link. A failed call is told to the person, and nothing is recorded. A `Before creating` line that finds its title, or a `Stop` line, ends the sending: reply as the note's next-to-last line says, record nothing, and run the person's answer as the note says.
 
 ## 5. Record
 
@@ -32,12 +37,18 @@ Done when: the check reports nothing on those lines.
 
 ## 6. Run again, when the note says to
 
-A note that ends "Then run this command again" has not sent the brief yet. Run that command now, in this turn, and do steps 2 to 5 with the note it prints.
+A note with a "Then run this command again" line has not sent the brief yet. Run that command now, in this turn, and do steps 2 to 5 with the note it prints.
 
-Done when: the last note you followed did not end that way.
+Done when: the last note you followed had no such line.
 
-## 7. Tell the person
+## 7. Check what arrived
 
-Say what went where: each page or item by its title, the place the note named, and its link. Give the note's `Diagram` line when it has one. Say the page is a copy: an edit made there by hand is replaced by the next sending.
+Do the last note's `Check` line: read back what was sent, save it, and run the command it gives.
 
-Done when: the reply holds a link for each thing sent.
+Done when: you hold what it prints, and have done what its first line says.
+
+## 8. Tell the person
+
+Say what went where: each page or item by its title, the place the note named, and its link. Give the note's `Diagram` line when it has one. Say the page is a copy: an edit made there by hand is replaced by the next sending. End with the lines the check's first line names, word for word, as that line says.
+
+Done when: the reply holds a link for each thing sent and ends with those lines.

@@ -19,4 +19,7 @@
 - Before a brief is sent the records are frozen, so a yes names exactly what was approved. A later brief lists what has changed since and asks for a yes to those changes only.
 - A yes counts however it reached you: in conversation, by email or as a comment on the page.
 - After a change to something approved, whether it goes back for sign-off is your call. Status says what changed; regrouping into features never reopens an approval.
-- The page sent is a copy: an edit made on it by hand is lost at the next sending.
+- The page sent is a copy: an edit made on it by hand is lost at the next sending, and so is a picture put on it by hand. A macro put on it by hand stops the sending until you take it off.
+- An approver's comment on a sentence stays on that sentence when the brief is sent again. If the sentence changed, you are told which comment lost its place; it is still listed on the page.
+- If the brief's title is already used in the space, nothing is sent: you are asked whether to update that page or which name to send under. You can also give the page a name of your own the first time it is sent.
+- After sending, the page is read back and you are told whether its words arrived as prepared; anything that differs is named. Its process map goes as a picture, which that read cannot show.

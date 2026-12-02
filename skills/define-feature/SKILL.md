@@ -9,17 +9,15 @@ A reply starts at step 6.
 
 "Picture": run `python3 <skill folder>/../../helper/ba.py bundle handover <the Feature's ID>`, reply with each `mermaid` block of the brief it wrote, unchanged, and end the turn.
 
-## 1. Read the records
+## 1. Read
 
-Run `python3 <skill folder>/../../helper/ba.py check --shape all`; read `work.md` and the feature's file in `records/`. A feature with no Feature record gets a draft one, its `Intent` the person's words.
+Run `python3 <skill folder>/../../helper/ba.py check --shape all`; read `work.md` and the feature's file in `records/`. A feature with no record gets a draft Feature, its `Intent` the person's words.
 
 Done when: you hold the shapes, the Feature, its requirements and Flows.
 
-## 2. Write the jobs
+## 2. Jobs
 
-A job is one named person, in one situation, wanting one result. Find them in its `Intent` and requirements.
-
-Each job with no Flow gets a draft:
+A job is one named person, in one situation, wanting one result, found in the Feature's `Intent` and requirements. Each job with no Flow gets a draft:
 
 - `Trigger` is the situation, `Overview` the job in one sentence, `Source` its requirement's.
 - Its steps are what a person or team does or receives, the first and last at least.
@@ -29,7 +27,7 @@ A new branch goes into its job's Flow: a `Go to` in from the step it follows, an
 
 Done when: the `Flow` line names a Flow of two steps or more for every job.
 
-## 3. Find the gaps
+## 3. Gaps
 
 1. a Flow whose last step is no one's result
 2. a decision's `Go to` with no condition
@@ -39,13 +37,13 @@ Done when: the `Flow` line names a Flow of two steps or more for every job.
 
 On "it depends" or a job passing between people, read [shared/cards/walk-a-process.md](../../shared/cards/walk-a-process.md). On two conditions on one step, read [shared/cards/untangle-the-rules.md](../../shared/cards/untangle-the-rules.md).
 
-Write each gap as a Question: `About` names the Flow or Requirement, `Working answer` is your recommended answer, `Owner` the Work's business analyst. Ask every gap answerable now; hold one back only when its answer depends on an unanswered Question.
+Write each gap as a Question: `About` the Flow or Requirement, `Working answer` your recommended answer, `Owner` the Work's business analyst. Ask every gap answerable now; hold one back only when its answer depends on an unanswered Question.
 
 Done when: each gap is a Question with those lines, or held back.
 
 ## 4. Check
 
-Run `python3 <skill folder>/../../helper/ba.py check --fix` and do each fix it states for the records.
+Run `python3 <skill folder>/../../helper/ba.py check --fix` and do each fix for the records.
 
 Done when: none is left.
 
@@ -64,6 +62,8 @@ Reply with this, filled from the records.
 - <requirement name>: <statement>
   - To confirm: <an example you added>
 
+Method: <titles of cards read; omit with none>
+
 **Questions** <omit when none>
 1. <question>
    Recommended: <its working answer>. "Yes" takes it.
@@ -73,15 +73,16 @@ These are drafts. Answer by number, or say "picture".
 
 Done when: the reply is the filled template. End the turn.
 
-## 6. Record answers
+## 6. Answers
 
-1. Add `Answer`, and `Answered by` naming its `Owner`, to each Question answered; "yes" makes its working answer the answer. Done when: each has both.
-2. Write what follows: steps, `Go to` lines with conditions, a Requirement naming the Feature for each rule, an example each side of its condition (the person's own as `said:`). Done when: every answer shows in a Flow or Requirement.
-3. A screen, storage or how a system works goes under `### Left to engineering` on its requirement. A solution named, not a need: read [shared/cards/ladder-to-the-need.md](../../shared/cards/ladder-to-the-need.md). Done when: no step or statement holds it.
-4. After "yes" to every question, or "stop", do step 7; else steps 3 to 5.
+On a reply to your questions, read [references/answers.md](references/answers.md) and do each of its steps.
+
+Done when: each Question answered has `Answer` and `Answered by`, and every answer shows in a Flow or Requirement.
+
+After "yes" to every question, or "stop", do step 7; else steps 3 to 5.
 
 ## 7. Stop asking
 
-Do step 4. With none of your Questions unanswered, set `Status: confirmed` on the Feature's Flows. Say `slice-requirements` makes the handover brief. End the turn.
+Do step 4. With all your Questions answered, set `Status: confirmed` on the Feature's Flows. Say `slice-requirements` makes the handover brief. End the turn.
 
 Done when: the reply asks nothing.

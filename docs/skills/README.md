@@ -1,5 +1,7 @@
 # Which skill do I reach for?
 
+New here? [Install it, and do a first small job](getting-started.md) first.
+
 Nine skills, each for one job a business analyst does. Say what you want in your own words and the assistant picks the skill; the pages below tell you what to expect from each, and how to tell it is working.
 
 | I want to... | Reach for |
@@ -13,6 +15,23 @@ Nine skills, each for one job a business analyst does. Say what you want in your
 | see where the work stands, what to do next and who I am waiting on, with messages to chase them | [report-status](report-status.md) |
 | check what was agreed, what a feature covers or who owes an answer | [ask-records](ask-records.md) |
 | make the briefs look like my organisation's own documents, and set where they are sent | [adopt-house](adopt-house.md) |
+
+The skills share one small program. Everything it does is listed, one sentence each, on the page for [the helper](helper.md).
+
+## The methods behind the questions
+
+In [scope-work](scope-work.md) and [define-feature](define-feature.md) the assistant picks a method of questioning to suit what you have just said, and names it in its reply, on a line that starts "Method:". Each has a page that says when the assistant reaches for it, why it works, what it gives you, and a worked example. They are written for an analyst who has not yet chosen a method on purpose.
+
+| When... | The method |
+|---|---|
+| someone names a thing to build, not what a person needs | [Ladder to the need](ladder-to-the-need.md) |
+| nobody can say what the work leaves out | [Draw the scope line](draw-the-scope-line.md) |
+| the work needs several features | [Map the features](map-the-features.md) |
+| a job passes between people, or the answer is "it depends" | [Walk a process](walk-a-process.md) |
+| two conditions bear on one step | [Untangle the rules](untangle-the-rules.md) |
+| nothing says how well a feature must work | [Probe quality needs](probe-quality-needs.md) |
+
+You do not choose between them: the assistant reaches for one when the work calls for it. The pages are for understanding what it is doing, and for doing the same yourself in a meeting.
 
 ## A usual order
 

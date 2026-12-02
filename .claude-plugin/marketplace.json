@@ -3,12 +3,15 @@
   "owner": {
     "name": "Jarrod Rehbein"
   },
+  "metadata": {
+    "description": "Business-analysis skills for Claude Code and Cursor, as one plugin."
+  },
   "plugins": [
     {
       "name": "jarrodrehbein",
       "source": "./",
       "description": "Business-analysis skills: capture requirements from conversations and get them signed off.",
-      "version": "0.4.0"
+      "version": "0.5.0"
     }
   ]
 }
