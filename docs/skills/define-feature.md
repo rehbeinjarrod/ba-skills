@@ -16,6 +16,7 @@
 
 **Good to know**
 
+- When it uses a method of questioning it names it, on a line that starts "Method:". Each has a page: [Walk a process](walk-a-process.md), [Untangle the rules](untangle-the-rules.md), [Probe quality needs](probe-quality-needs.md), [Ladder to the need](ladder-to-the-need.md).
 - A job is one named person, in one situation, wanting one result.
 - A new branch of a job that already has a process goes into that process, with a way in and a way back, not into a second one.
 - A question asked is a question recorded, with a working answer, so work can go on while its owner confirms.

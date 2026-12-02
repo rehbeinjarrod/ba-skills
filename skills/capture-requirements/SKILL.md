@@ -5,26 +5,20 @@ description: Turns material into draft requirements, flows, open questions and o
 
 First read [RULES.md](../../shared/RULES.md).
 
-A reply to your draft starts at step 8.
+A reply to your draft starts at step 6.
 
-## 1. Find the workspace
+## 1. Read
 
-Run `python3 <skill folder>/../../helper/ba.py check`. If it lists records, read `work.md`.
+Run `python3 <skill folder>/../../helper/ba.py check`, and read `work.md` if it lists records. Run `python3 <skill folder>/../../helper/ba.py check --shape all`.
 
-Done when: you know the records, or that there are none.
+Done when: you hold the shapes, and know the records or that there are none.
 
-## 2. Get the shapes
-
-Run `python3 <skill folder>/../../helper/ba.py check --shape all`.
-
-Done when: you hold the shapes.
-
-## 3. Itemise the material
+## 2. Itemise
 
 Each point becomes one of:
 
 - a Requirement: something asked of the work, a deadline or a won't-have included
-- a Question: something unknown or unsettled. What the material, or you, take as true meanwhile is its `Working answer`
+- a Question: something unknown or unsettled, its `Working answer` what the material, or you, take as true meanwhile
 - a step in a Flow: who does what, then what
 - a line on the Work: goal, people, out of scope
 
@@ -32,33 +26,27 @@ Where a rule has an edge the material leaves open, add one example of your own. 
 
 Done when: every point is an item, or on a short "not used" list.
 
-## 4. Label the items
+## 3. Write the drafts
 
-Each item gets one label; with no records yet, **new**.
+Give each item one label; with no records yet, **new**.
 
 - **new**: its own record
 - **duplicate of** a record that already says it: nothing
-- **refines** a record (same need, more exact) or **conflicts with** one (both cannot be true): a Question whose `About` names that record and whose `Context` holds the new wording or example
+- **refines** a record (same need, more exact) or **conflicts with** one (both cannot be true): a Question `About` that record, its `Context` the new wording or example
 
-Done when: every item has a label.
+Write each item as its label says, in its shape. With no `work.md`, start it with the Work record and its yes or no lines, `no` where the material is silent.
 
-## 5. Write the drafts
+Done when: every item is labelled, and in `work.md` as a draft unless a duplicate.
 
-With no `work.md`, start it with the Work record and its yes or no lines, `no` where the material is silent.
+## 4. Check
 
-Write each item as its label says, in its shape from step 2.
-
-Done when: every item but a duplicate is in `work.md` as a draft.
-
-## 6. Check
-
-Run `python3 <skill folder>/../../helper/ba.py check` and do each fix it states.
+Run `python3 <skill folder>/../../helper/ba.py check` and do each fix.
 
 Done when: it reports no findings, and a `Home:` page is saved.
 
-## 7. Show the draft
+## 5. Show
 
-Reply with this, filled in from `work.md`.
+Reply with this, filled from `work.md`.
 
 ```
 **Captured**
@@ -86,9 +74,9 @@ These are drafts. Say "confirm", or tell me what to change.
 
 Done when: the reply is the filled template, asking every Question answerable now. End the turn.
 
-## 8. Confirm
+## 6. Confirm
 
-1. Change each record the person corrected, and each record an accepted refinement is `About`, to say the new wording, a confirmed record included. Done when: each says it.
-2. On what they accepted, set `Status: confirmed` and change `proposed:` to `said:`. Add `Answer` and `Answered by` to each Question they answered or settled, a confirmed working answer included. Done when: no accepted record is a draft.
-3. Run `python3 <skill folder>/../../helper/ba.py check --fix`, then do step 6. Done when: step 6 is.
-4. Tell the person what is confirmed and what is still open. Done when: the reply names both.
+1. Reword each record the person corrected, and each an accepted refinement is `About`, confirmed ones included. Done when: each says the new wording.
+2. On what they accepted, set `Status: confirmed` and change `proposed:` to `said:`. Add `Answer` and `Answered by` to each Question answered or settled, a confirmed working answer included. Done when: no accepted record is a draft.
+3. Run `python3 <skill folder>/../../helper/ba.py check --fix`, then do step 4. Done when: step 4 is.
+4. Reply with what is confirmed and what is open. Done when: it names both.

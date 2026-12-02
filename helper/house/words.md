@@ -103,6 +103,7 @@ Sentences from the records are never changed by this list.
 | Business item | Business item |  |
 | Delivery item | Delivery item |  |
 | Diagram source | Diagram source (Mermaid). Shown here as text; the steps below say the same. |  |
+| Timeline source | Diagram source (Mermaid). Shown here as text; the dates are in the table above. |  |
 | Steps in words | Steps in words |  |
 | Requirements and sign-off | Requirements and sign-off |  |
 | Scope brief | Scope brief |  |

@@ -16,6 +16,7 @@
 
 **Good to know**
 
+- When it uses a method of questioning it names it, on a line that starts "Method:". Each has a page: [Ladder to the need](ladder-to-the-need.md), [Draw the scope line](draw-the-scope-line.md), [Map the features](map-the-features.md).
 - Agreeing a scope and signing off are different things: "we will build this" against "this is what we are building". Sign-off comes later, through [prepare-signoff-brief](prepare-signoff-brief.md).
 - This is where a work becomes Large: you say its goal needs several features.
 - Asking to send the Scope brief is the yes: it goes without a second question.

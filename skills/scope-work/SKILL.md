@@ -35,11 +35,11 @@ The scope has seven points, in order:
 6. Whether it needs several features, and their names: `Several features`. On yes, read [shared/cards/map-the-features.md](../../shared/cards/map-the-features.md).
 7. Whether a regulation or contract applies, or information moves from an old system.
 
-A point is settled when the person said it or its Question has an `Answer`. Each point not settled gets a Question: `Working answer` is the answer you recommend, a statement that stands alone; `Owner` is the person.
+A point is settled when the person said it or its Question has an `Answer`. Each point not settled gets a Question: `Working answer` the answer you recommend, a statement that stands alone; `Owner` the person.
 
-Ask every Question that can be answered now. Hold one back only when its answer depends on a Question not yet answered.
+Ask every Question that can be answered now. Hold one back only when its answer depends on an unanswered Question.
 
-Done when: every point is settled, a Question with both lines, or held back for the Question it depends on.
+Done when: every point is settled, a Question with both lines, or held back.
 
 ## 4. Check
 
@@ -61,6 +61,8 @@ Reply with this, filled from `work.md`.
 - Decides: <Approvers; "not known yet">
 - <status's Size line>
 
+Method: <titles of cards read; omit with none>
+
 **Questions**
 1. <question>
    Recommended: <its working answer>. "Yes" takes it.
@@ -79,10 +81,8 @@ Done when: the reply is the filled template and asks every Question that can be 
 
 ## 7. Brief
 
-1. Unless it is there, add the Question "Does <sponsor> agree the scope of this work?", its `Owner` the sponsor. Done when: `work.md` holds it.
-2. Run `python3 <skill folder>/../../helper/ba.py bundle scope`. Done when: it wrote `faces/scope.md`.
-3. Read `faces/scope.md` to the end. Put your passage in place of each slot, its quoted lines included. Done when: no line starts `> {slot:`.
-4. Run `python3 <skill folder>/../../helper/ba.py check` and do each fix. Done when: it reports nothing under `faces/scope.md`.
-5. Reply with your passages, the file, what is still open and who is to agree it.
+On "make the brief", read [references/brief.md](references/brief.md) and do each of its steps.
+
+Done when: the reply gives your passages, the file, what is still open and who is to agree it.
 
 To send it when asked, follow [PUBLISH.md](../../shared/PUBLISH.md) for `scope`.
